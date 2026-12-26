@@ -63,8 +63,8 @@ h1,h2,h3{font-family:var(--font-serif);font-weight:400;margin:0;text-wrap:balanc
 .crest{display:inline-grid;place-items:center;width:56px;height:56px;border-radius:var(--radius-pill);background:var(--crest-cream);box-shadow:0 0 0 2px var(--crest-green);flex:none}
 .crest img{width:42px}
 .club-name{font-family:var(--font-serif);font-size:15px;line-height:20px;letter-spacing:.04em}
-.nav{display:flex;gap:var(--space-2) var(--space-4);flex-wrap:wrap;font-size:15px;line-height:22px}
-.nav a{color:var(--ink-muted);text-decoration:none}
+.nav{display:flex;gap:0 var(--space-4);flex-wrap:wrap;font-size:15px;line-height:22px}
+.nav a{color:var(--ink-muted);text-decoration:none;padding-block:9px}
 .nav a:hover{color:var(--ink);text-decoration:underline}
 .title{font-size:clamp(34px,8.5vw,48px);line-height:1.1}
 .sub{margin:0;font-size:16px;line-height:24px;color:var(--ink-muted)}
@@ -76,6 +76,7 @@ h1,h2,h3{font-family:var(--font-serif);font-weight:400;margin:0;text-wrap:balanc
 .tile{margin:0;display:grid;gap:var(--space-2)}
 .tile img,.tile video{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-sm);display:block;background:var(--ground-raised)}
 .tile.wide{grid-column:1/-1}
+video.vid{cursor:pointer}
 .tile.wide img{aspect-ratio:2/1}
 .tile b a{color:var(--ink);text-decoration-color:var(--line-strong);text-underline-offset:3px}
 .tile figcaption{display:grid;gap:2px}
@@ -112,14 +113,7 @@ section{padding-block:var(--space-12) 0}
 .when strong{font:500 22px/1.2 var(--font-sans)}
 .when span{font-size:14px;line-height:20px;color:var(--ink-muted)}
 
-/* flights */
 .panel{background:var(--ground-raised);border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden}
-.board-head,.board-row{display:grid;grid-template-columns:minmax(0,1fr) 56px;gap:var(--space-1) var(--space-3);align-items:center;padding:var(--space-3) var(--space-4)}
-.board-head{background:var(--club);color:var(--on-club);font:600 12px/16px var(--font-sans);letter-spacing:.14em;text-transform:uppercase}
-.board-row+.board-row{border-top:1px solid var(--line)}
-.board-name{font-weight:600}
-.board-code{font-weight:600;letter-spacing:.06em;text-align:right}
-.board-flight{grid-column:1/-1;font-size:14px;line-height:20px;color:var(--ink-muted)}
 
 /* costs */
 .ledger{width:100%;border-collapse:collapse;font-size:15px}
@@ -178,7 +172,7 @@ footer details{margin-top:var(--space-2)}
       <a class="club" href="./"><span class="crest"><img src="img/kgc-logo.png" alt="" width="42" height="40"></span><span class="club-name">Kenly Golf Club</span></a>
       <nav class="nav" aria-label="Sections"><a href="#stay">Stay</a><a href="#weekend">Weekend</a><a href="#golf">Golf</a><a href="#costs">Costs</a><a href="#feedback">Feedback</a><a href="survey.html#results">Survey results</a></nav>
     </div>
-    <span class="eyebrow">Proposed itinerary · Trip No. 4</span>
+    <span class="eyebrow">Trip No. 4 · Spring 2027</span>
     <h1 class="title">St. George + Vegas</h1>
     <p class="sub">Thursday, May 13 – Sunday, May 16, 2027 · <b id="countdown">May 13 kickoff</b></p>
     <p class="sub">Tee times and the house are booked, but fully refundable.</p>
@@ -189,9 +183,9 @@ footer details{margin-top:var(--space-2)}
 <main class="wrap">
   <div class="summary" aria-label="Trip highlights">
     <figure class="tile wide"><img src="img/sg-strip.jpg" alt="Las Vegas at night" width="1400" height="933"><figcaption><b>Las Vegas</b><span>Thursday night</span></figcaption></figure>
-    <figure class="tile"><video class="vid" src="vid/wolfcreek.mp4" poster="vid/wolfcreek.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Aerial video of Wolf Creek Golf Club"></video><figcaption><b><a href="https://www.golfwolfcreek.com/" target="_blank" rel="noopener">Wolf Creek</a></b><span>Friday · booked</span></figcaption></figure>
-    <figure class="tile"><video class="vid" src="vid/sandhollow.mp4" poster="vid/sandhollow.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Aerial video of Sand Hollow"></video><figcaption><b><a href="https://sandhollowresort.com/" target="_blank" rel="noopener">Sand Hollow</a></b><span>Saturday · booked</span></figcaption></figure>
-    <figure class="tile"><video class="vid" src="vid/blackdesert.mp4" poster="vid/blackdesert.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Aerial video of Black Desert"></video><figcaption><b><a href="https://www.blackdesertresort.com/golf" target="_blank" rel="noopener">Black Desert</a></b><span>Possible Saturday switch</span></figcaption></figure>
+    <figure class="tile"><video class="vid" src="vid/wolfcreek.mp4" poster="vid/wolfcreek.jpg" muted loop playsinline preload="metadata" aria-label="Aerial video of Wolf Creek Golf Club"></video><figcaption><b><a href="https://www.golfwolfcreek.com/" target="_blank" rel="noopener">Wolf Creek</a></b><span>Friday · booked</span></figcaption></figure>
+    <figure class="tile"><video class="vid" src="vid/sandhollow.mp4" poster="vid/sandhollow.jpg" muted loop playsinline preload="metadata" aria-label="Aerial video of Sand Hollow"></video><figcaption><b><a href="https://sandhollowresort.com/" target="_blank" rel="noopener">Sand Hollow</a></b><span>Saturday · booked</span></figcaption></figure>
+    <figure class="tile"><video class="vid" src="vid/blackdesert.mp4" poster="vid/blackdesert.jpg" muted loop playsinline preload="metadata" aria-label="Aerial video of Black Desert"></video><figcaption><b><a href="https://www.blackdesertresort.com/golf" target="_blank" rel="noopener">Black Desert</a></b><span>Possible Saturday switch</span></figcaption></figure>
     <figure class="tile"><img src="img/zp-hottub.jpg" alt="Hot tub on the upstairs deck at sunset, Zephyr House" width="1400" height="935"><figcaption><b><a href="https://www.airbnb.com/rooms/1720516961793957325" target="_blank" rel="noopener">Zephyr House</a></b><span>Fri–Sat · booked</span></figcaption></figure>
   </div>
 
@@ -204,7 +198,7 @@ footer details{margin-top:var(--space-2)}
     <div class="grid2">
       <article class="card">
         <img src="img/sg-strip.jpg" alt="Las Vegas at night" width="1400" height="933" loading="lazy">
-        <div class="card-body"><span class="eyebrow">Thu · 1 night</span><h3>Las Vegas</h3><p>A hotel close to the show, so dinner and Santana are a walk. Three rooms with two beds each.</p></div>
+        <div class="card-body"><span class="eyebrow">Thu · 1 night</span><h3>Las Vegas</h3><p>Not booked yet. Three rooms with two beds each.</p></div>
       </article>
       <article class="card">
         <img src="img/zp-backyard.jpg" alt="Private backyard at Zephyr House at sunset, with the sunken fire pit and covered dining area" width="1400" height="935" loading="lazy">
@@ -223,7 +217,6 @@ footer details{margin-top:var(--space-2)}
     <div class="sec-head">
       <span class="eyebrow">The weekend</span>
       <h2>Four days at a glance</h2>
-      <p>Times are local, so watch the time zone: Vegas and Mesquite are on Pacific time, St. George is an hour ahead.</p>
     </div>
     <div class="grid2">
       <article class="card">
@@ -269,9 +262,9 @@ footer details{margin-top:var(--space-2)}
         <div class="day-body">
           <h3 class="day-title">Heading home</h3>
           <ul class="day-list">
-            <li><span class="time">Early</span><span>Leave the house around 8 AM Utah time</span></li>
-            <li><span class="time">Mid-morning</span><span>At LAS around 9 AM Vegas time <span class="note">· you gain the hour back</span></span></li>
-            <li><span class="time">Late morning</span><span>Flights home <span class="note">· East Coast: 11:30–1:30 departures, no red-eye</span></span></li>
+            <li><span class="time">8:00 MT</span><span>Leave the house</span></li>
+            <li><span class="time">9:00 PT</span><span>At LAS <span class="note">· you gain the hour back</span></span></li>
+            <li><span class="time">Midday</span><span>Flights home</span></li>
           </ul>
         </div>
       </article>
@@ -282,29 +275,29 @@ footer details{margin-top:var(--space-2)}
     <div class="sec-head">
       <span class="eyebrow">Golf</span>
       <h2>Two rounds</h2>
-      <p>One on the drive out and one on Saturday afternoon. Both are booked, with Black Desert as a possible Saturday switch.</p>
+      <p>Friday on the drive out, Saturday afternoon near the house. Black Desert is a possible Saturday switch.</p>
     </div>
     <div class="grid2">
       <article class="card">
-        <video class="vid" src="vid/wolfcreek.mp4" poster="vid/wolfcreek.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Aerial video of Wolf Creek Golf Club"></video>
+        <video class="vid" src="vid/wolfcreek.mp4" poster="vid/wolfcreek.jpg" muted loop playsinline preload="metadata" aria-label="Aerial video of Wolf Creek Golf Club"></video>
         <div class="card-body">
           <span class="eyebrow">Friday · Mesquite, NV</span>
           <h3><a href="https://www.golfwolfcreek.com/" target="_blank" rel="noopener">Wolf Creek Golf Club</a></h3>
           <div class="when"><strong>9:30 + 10:00</strong><span>PT · booked</span></div>
-          <p>Elevated tees and canyon carries, right on the drive from Vegas. A twosome at 9:30 and a foursome at 10:00; a large group took 10:10 through 1:40, so the two groups aren't back to back. Rounds run 5+ hours, and there's no denim of any kind.</p>
+          <p>Elevated tees and canyon carries, right on the drive from Vegas. Twosome at 9:30, foursome at 10:00. Rounds run 5+ hours, and there's no denim of any kind.</p>
         </div>
       </article>
       <article class="card">
-        <video class="vid" src="vid/sandhollow.mp4" poster="vid/sandhollow.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Aerial video of Sand Hollow"></video>
+        <video class="vid" src="vid/sandhollow.mp4" poster="vid/sandhollow.jpg" muted loop playsinline preload="metadata" aria-label="Aerial video of Sand Hollow"></video>
         <div class="card-body">
           <span class="eyebrow">Saturday · Hurricane, UT</span>
           <h3><a href="https://sandhollowresort.com/" target="_blank" rel="noopener">Sand Hollow Championship</a></h3>
           <div class="when"><strong>1:10 + 1:22</strong><span>MT · booked</span></div>
-          <p>Red sand fairways and a back nine along lava-rock cliffs. The foursome goes off first at 1:10 and the twosome follows at 1:22, so the two groups should finish close together. Expect 4 to 4½ hours, and afternoon heat: bring water.</p>
+          <p>Red sand fairways and a back nine along lava-rock cliffs. Foursome at 1:10, twosome at 1:22. Expect 4 to 4½ hours, and afternoon heat: bring water.</p>
         </div>
       </article>
       <article class="card">
-        <video class="vid" src="vid/blackdesert.mp4" poster="vid/blackdesert.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Aerial video of Black Desert"></video>
+        <video class="vid" src="vid/blackdesert.mp4" poster="vid/blackdesert.jpg" muted loop playsinline preload="metadata" aria-label="Aerial video of Black Desert"></video>
         <div class="card-body">
           <span class="eyebrow">Saturday · Ivins, UT · Possible switch</span>
           <h3><a href="https://www.blackdesertresort.com/golf" target="_blank" rel="noopener">Black Desert</a></h3>
@@ -357,8 +350,7 @@ footer details{margin-top:var(--space-2)}
       <details><summary>What should I pack for golf?</summary><p>Wolf Creek doesn't allow denim of any kind. Mid-May highs can reach the 90s, so bring sunscreen, a hat and a water bottle. Carts are included at both courses.</p></details>
       <details><summary>What are the house rules?</summary><p>Quiet hours are 11 PM to 7 AM. No parties, and no smoking or vaping. There are security cameras outside. Cars go in the garage and driveway. Check-in and check-out times come with the booking.</p></details>
       <details><summary>Do we need cars?</summary><p>We'd get two rental cars or one large SUV at LAS with room for six sets of clubs.</p></details>
-      <details><summary>Where does booking stand?</summary><p>Wolf Creek is booked: 9:30 and 10:00 on Friday. Zephyr House is booked for Friday and Saturday nights. Sand Hollow is booked: 1:10 and 1:22 on Saturday. Santana tickets are next. Black Desert opens 14 days out, around May 1, if we decide to switch.</p></details>
-      <details><summary>Can I still see the survey?</summary><p>Yes. The <a href="survey.html#results">survey results</a> are still up, and you can change your answers there.</p></details>
+      <details><summary>What's left to book?</summary><p>The Vegas hotel, and Santana tickets if we go. Everything booked so far is refundable. Black Desert opens 14 days out, around May 1, if we decide to switch.</p></details>
     </div>
   </section>
 
@@ -380,7 +372,7 @@ footer details{margin-top:var(--space-2)}
 
 <footer>
   <div class="wrap">
-    <p>Kenly Golf Club · Trip No. 4 · Proposed: St. George + Vegas, May 13–16, 2027. Prices are estimates from 2026 rates.</p>
+    <p>Kenly Golf Club · Trip No. 4 · St. George + Vegas, May 13–16, 2027. Golf and house prices are what we're paying; the rest are estimates.</p>
     <details>
       <summary>Photo credits</summary>
       <p>Zephyr House: the Airbnb listing. Sand Hollow: Vacation Rentals at Sand Hollow Resort. Black Desert: blackdesertresort.com. Wolf Creek: GolfPass. Las Vegas: "Las Vegas Strip from Resorts World February 2023 HDR 1", Wikimedia Commons (CC BY-SA 4.0). Course videos: Wolf Creek, Sand Hollow and Troon (Black Desert).</p>
@@ -433,8 +425,19 @@ footer details{margin-top:var(--space-2)}
 })();
 </script>
 <script>
-(function(){var vs=document.querySelectorAll('video.vid');function go(v){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){});}
-if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)go(e.target);else e.target.pause();});},{threshold:.2});vs.forEach(function(v){io.observe(v);});}else{vs.forEach(go);}})();
+(function(){
+  var vs=document.querySelectorAll("video.vid"),still=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function go(v){if(v.dataset.stopped)return;v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}
+  function toggle(v){if(v.paused){delete v.dataset.stopped;go(v)}else{v.dataset.stopped="1";v.pause()}}
+  vs.forEach(function(v){
+    v.tabIndex=0;v.setAttribute("aria-label",v.getAttribute("aria-label")+". Select to play or pause.");
+    if(still)v.dataset.stopped="1";
+    v.addEventListener("click",function(){toggle(v)});
+    v.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();toggle(v)}});
+  });
+  if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)go(e.target);else e.target.pause()})},{threshold:.2});vs.forEach(function(v){io.observe(v)})}
+  else vs.forEach(go);
+})();
 </script>
 </body>
 </html>
